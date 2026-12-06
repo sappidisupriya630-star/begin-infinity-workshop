@@ -8,8 +8,8 @@ const users=[
        "name":"Jane Doe",
         "image":"jane.png",
         "gender":"female" 
-    },
-]
+    }
+];
 var curid=0;
 function toggleUser()
 {
@@ -24,7 +24,7 @@ function toggleUser()
 }
 function randomUser()
 {
-    fetch("http://randomuser.me/api")
+    fetch("https://randomuser.me/api")
     .then(function(res)
 {
     return res.json();
